@@ -8,11 +8,11 @@
 
 The **MO YOUNG LIMITED** SDK connects supported **Da Fit smartwatches** to iOS apps over Bluetooth Low Energy. This repository includes CRPSmartBand.xcframework, a SwiftUI sample and a bilingual developer guide. The sample groups settings, activity, health, reminders, watch faces and firmware updates into 78 modules.
 
-[Developer guide](https://moyoung-dev.github.io/watch-sdk-ios/#en-home) · [API reference](https://moyoung-dev.github.io/watch-sdk-ios/#en-api-reference) · [FAQ](https://moyoung-dev.github.io/watch-sdk-ios/#en-12-faq) · [Offline guide](docs/index.html) · [Download SDK and sample](https://github.com/moyoung-dev/watch-sdk-ios/archive/refs/heads/main.zip)
+[Developer guide](https://moyoung-dev.github.io/watch-sdk-ios/#en-home) · [API reference](https://moyoung-dev.github.io/watch-sdk-ios/#en-api-reference) · [FAQ](https://moyoung-dev.github.io/watch-sdk-ios/#en-12-faq) · [Download offline guide (HTML)](https://github.com/moyoung-dev/watch-sdk-ios/releases/download/v3.20.0/MoYoung-Watch-iOS-Guide-3.20.0.html) · [Download SDK and sample](https://github.com/moyoung-dev/watch-sdk-ios/archive/refs/heads/main.zip)
 
 <img src="screenshots/en-device.png" width="30%" alt="Nearby watches"> <img src="screenshots/en-features.png" width="30%" alt="Feature catalog"> <img src="screenshots/en-logs.png" width="30%" alt="API calls and callbacks">
 
-Use the [versioned guide](https://moyoung-dev.github.io/watch-sdk-ios/versions/3.20.0/#en-home) for SDK 3.20.0. Open the extracted `docs/index.html` in a browser to switch languages, search and copy examples offline. Swift source links in the guide require an internet connection. The [example index](sample/EXAMPLES.md) lists local source files.
+Use the [versioned guide](https://moyoung-dev.github.io/watch-sdk-ios/versions/3.20.0/#en-home) for SDK 3.20.0. Open the downloaded HTML file or the SDK archive’s `docs/index.html` in a browser to switch languages, search and copy examples offline. Swift source links in the guide require an internet connection. The [example index](sample/EXAMPLES.md) lists local source files.
 
 ## Add the SDK
 

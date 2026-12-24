@@ -1,6 +1,6 @@
 # Da Fit Watch · Swift Sample
 
-English · [简体中文](README_CN.md) · [Offline guide](../docs/index.html#en-home)
+English · [简体中文](README_CN.md) · [Download offline guide (HTML)](https://github.com/moyoung-dev/watch-sdk-ios/releases/download/v3.20.0/MoYoung-Watch-iOS-Guide-3.20.0.html)
 
 Scan for a watch, connect, read battery level and run examples from the catalog. Device, Features and Logs share one [DeviceSession](WatchSample/DeviceSession.swift). The SwiftUI sample targets iOS 16 or later and uses SDK 3.20.0. Built with Xcode 26.3.
 

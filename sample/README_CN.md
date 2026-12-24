@@ -1,6 +1,6 @@
 # Da Fit Watch · Swift Sample
 
-[English](README.md) · 简体中文 · [离线开发指南](../docs/index.html#home)
+[English](README.md) · 简体中文 · [下载离线指南（HTML）](https://github.com/moyoung-dev/watch-sdk-ios/releases/download/v3.20.0/MoYoung-Watch-iOS-Guide-3.20.0.html)
 
 用 iPhone 扫描附近的手表，连接后自动读取电量，再从功能目录运行 Swift 示例。设备、功能和日志三页共用 [DeviceSession](WatchSample/DeviceSession.swift)。SDK 3.20.0，SwiftUI，Sample 最低 iOS 16。开发环境为 Xcode 26.3。
 

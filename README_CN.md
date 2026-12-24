@@ -8,11 +8,11 @@
 
 **MO YOUNG LIMITED** 提供的 SDK 可通过低功耗蓝牙将支持的 **Da Fit 智能手表**接入 iOS 应用。本仓库包含 CRPSmartBand.xcframework、SwiftUI 示例和双语开发指南。示例按 78 个功能模块组织，涵盖设备设置、健康运动、消息提醒、表盘传输和固件升级。
 
-[开发指南](https://moyoung-dev.github.io/watch-sdk-ios/#home) · [接口速查](https://moyoung-dev.github.io/watch-sdk-ios/#接口速查) · [常见问题](https://moyoung-dev.github.io/watch-sdk-ios/#12-常见问题) · [离线指南](docs/index.html) · [下载 SDK 和示例](https://github.com/moyoung-dev/watch-sdk-ios/archive/refs/heads/main.zip)
+[开发指南](https://moyoung-dev.github.io/watch-sdk-ios/#home) · [接口速查](https://moyoung-dev.github.io/watch-sdk-ios/#接口速查) · [常见问题](https://moyoung-dev.github.io/watch-sdk-ios/#12-常见问题) · [下载离线指南（HTML）](https://github.com/moyoung-dev/watch-sdk-ios/releases/download/v3.20.0/MoYoung-Watch-iOS-Guide-3.20.0.html) · [下载 SDK 和示例](https://github.com/moyoung-dev/watch-sdk-ios/archive/refs/heads/main.zip)
 
 <img src="screenshots/zh-Hans-device.png" width="30%" alt="设备扫描列表"> <img src="screenshots/zh-Hans-features.png" width="30%" alt="功能目录"> <img src="screenshots/zh-Hans-logs.png" width="30%" alt="调用和回调日志">
 
-SDK 3.20.0 对应[固定版本指南](https://moyoung-dev.github.io/watch-sdk-ios/versions/3.20.0/#home)。解压后用浏览器打开 `docs/index.html`，可以离线切换语言、搜索并复制代码。指南中的 Swift 源码链接需要联网，离线可用[功能索引](sample/EXAMPLES.md)查找源文件。
+SDK 3.20.0 对应[固定版本指南](https://moyoung-dev.github.io/watch-sdk-ios/versions/3.20.0/#home)。用浏览器打开下载的 HTML 文件或 SDK 压缩包解压后的 `docs/index.html`，可以离线切换语言、搜索并复制代码。指南中的 Swift 源码链接需要联网，离线可用[功能索引](sample/EXAMPLES.md)查找源文件。
 
 ## 引入 SDK
 
