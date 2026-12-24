@@ -1,0 +1,4 @@
+# Keep distributed framework contents byte-for-byte identical to sdk/SHA256SUMS.
+sdk/*.framework/** -text -whitespace linguist-vendored
+sdk/*.xcframework/** -text -whitespace linguist-vendored
+sdk/SimulatorDependencies/** -text -whitespace linguist-vendored

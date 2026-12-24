@@ -1,0 +1,48 @@
+name: iOS sample
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check SDK, guides and package
+        run: |
+          if test -d /Applications/Xcode_26.3.app; then
+            echo "DEVELOPER_DIR=/Applications/Xcode_26.3.app/Contents/Developer" >> "$GITHUB_ENV"
+          fi
+          python3 .github/check.py --package
+      - name: Install the tagged SDK in a clean CocoaPods app
+        run: |
+          pod --version
+          if ! ruby -rxcodeproj -e 'puts Xcodeproj::VERSION' 2>/dev/null; then
+            export GEM_PATH="$(brew --prefix cocoapods)/libexec:$(ruby -e 'puts Gem.path.join(":")')"
+          fi
+          ruby .github/check-pods.rb
+      - name: Build simulator sample and tests
+        run: |
+          xcodebuild -version
+          python3 .github/check.py --simulator
+          xcodebuild -quiet -project sample/WatchSample.xcodeproj -scheme WatchSample \
+            -configuration Debug -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath "$RUNNER_TEMP/Simulator" build-for-testing
+          app="$RUNNER_TEMP/Simulator/Build/Products/Debug-iphonesimulator/WatchSample.app"
+          test -d "$app"
+          for lib in CRPSmartBand OTAFramework SpeexKit JLLogHelper JLBmpConvertKit RTKOTASDK RTKLEFoundation; do
+            test ! -d "$app/Frameworks/$lib.framework"
+          done
+      - name: Archive device sample without signing
+        run: |
+          xcodebuild -quiet -project sample/WatchSample.xcodeproj -scheme WatchSample \
+            -configuration Release -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/WatchSample.xcarchive" CODE_SIGNING_ALLOWED=NO archive
+          python3 .github/check.py --archive "$RUNNER_TEMP/WatchSample.xcarchive"

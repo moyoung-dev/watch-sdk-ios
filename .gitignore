@@ -1,0 +1,16 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+*.xcodeproj/project.xcworkspace/
+DerivedData/
+build/
+*.xcarchive/
+*.xcresult/
+*.ipa
+*.mobileprovision
+*.p12
+*.cer
+*.dSYM/
+__pycache__/
+/dist/
+/sample/Signing.local.xcconfig

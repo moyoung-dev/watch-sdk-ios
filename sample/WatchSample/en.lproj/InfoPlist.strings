@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "Watch Sample";
+"NSBluetoothAlwaysUsageDescription" = "Scan for a nearby Da Fit watch, connect to it and read the data you request.";

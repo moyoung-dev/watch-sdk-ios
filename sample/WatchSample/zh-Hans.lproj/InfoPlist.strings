@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "手表示例";
+"NSBluetoothAlwaysUsageDescription" = "用于扫描和连接附近的 Da Fit 手表，并读取你选择查询的数据。";
